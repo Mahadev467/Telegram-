@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nifty King</title>
+
+<!-- PASTE META PIXEL CODE HERE -->
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📈 Nifty King</h1>
+
+<h2>Join Our Share Market Telegram Community</h2>
+
+<p class="subtitle">
+Stay updated with educational market insights, analysis and learning resources.
+</p>
+
+<div class="box">
+<p>✅ Daily Market Updates</p>
+<p>✅ Educational Trading Content</p>
+<p>✅ Technical Chart Analysis</p>
+<p>✅ Important Market News</p>
+<p>✅ Learning Resources</p>
+</div>
+
+<a href="https://t.me/+CmsDCtWUacliZjE1" class="btn">
+📲 Join Telegram Channel
+</a>
+
+<p class="disclaimer">
+Disclaimer: This content is only for educational and informational purposes.
+Trading and investing involve risk. Please do your own research before making any financial decision.
+</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#081224,#0d2f63,#081224);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.container{
+width:100%;
+max-width:420px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:30px 22px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.45);
+border:1px solid rgba(255,255,255,.15);
+}
+
+h1{
+font-size:34px;
+margin-bottom:10px;
+}
+
+h2{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.subtitle{
+color:#d6d6d6;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+.box{
+background:rgba(255,255,255,.07);
+padding:18px;
+border-radius:14px;
+text-align:left;
+margin-bottom:25px;
+}
+
+.box p{
+margin:10px 0;
+font-size:16px;
+}
+
+.btn{
+display:block;
+background:#229ED9;
+color:#fff;
+text-decoration:none;
+padding:16px;
+font-size:18px;
+font-weight:bold;
+border-radius:14px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#1487c3;
+transform:scale(1.03);
+}
+
+.disclaimer{
+margin-top:22px;
+font-size:12px;
+line-height:1.6;
+color:#cfcfcf;
+}// Nifty King Landing Page
+
+console.log("Nifty King Loaded Successfully");
+
+// Button click animation
+const btn = document.querySelector(".btn");
+
+if (btn) {
+  btn.addEventListener("click", function () {
+    btn.style.transform = "scale(0.97)";
+
+    setTimeout(() => {
+      btn.style.transform = "scale(1)";
+    }, 150);
+  });
+}
+
+// Smooth fade-in animation
+window.addEventListener("load", () => {
+  document.body.style.opacity = "0";
+  document.body.style.transition = "opacity 0.8s ease";
+  setTimeout(() => {
+    document.body.style.opacity = "1";
+  }, 100);
+});
